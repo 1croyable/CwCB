@@ -3,34 +3,19 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "aat"
+name = "raybind"
 version = "0.1.0"
-description = "Anchor-based Additive Transport model for PyTorch."
+description = "RayBind recurrent layers for PyTorch"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
-dependencies = ["torch>=2.0"]
+dependencies = ["torch>=2.4"]
 
-keywords = [
-    "pytorch",
-    "neural-network",
-    "classification",
-    "transport",
-    "representation-learning"
-]
-
-classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3",
-    "Topic :: Scientific/Engineering :: Artificial Intelligence"
-]
+[project.optional-dependencies]
+cuda = ["triton>=3.2; platform_system == 'Linux'", "triton-windows>=3.2; platform_system == 'Windows'"]
 
 [tool.setuptools.packages.find]
-where = ["."]
-include = ["aat*"]
+include = ["raybind", "raybind.*"]
 
-[project.urls]
-Homepage = "https://github.com/1croyable/AAT"
-Repository = "https://github.com/1croyable/AAT"
+[tool.setuptools.package-data]
+"raybind.cuda" = ["*.cu"]
