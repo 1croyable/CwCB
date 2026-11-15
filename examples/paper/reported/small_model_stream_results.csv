@@ -1,0 +1,13 @@
+model,seed,reset_interval,targets,nll,accuracy,scope,signature
+aat_no_h,0,256,16128,4.777860483479878,0.27734375,State may cross document boundaries; excludes same initial training-length targets.,152bfa26d037903dcb3494a5b5a136a48d977f7ec7c8b0973db8bffbfad6d26c
+aat_no_h,0,continuous,16128,4.755857217879522,0.27883184523809523,State may cross document boundaries; excludes same initial training-length targets.,152bfa26d037903dcb3494a5b5a136a48d977f7ec7c8b0973db8bffbfad6d26c
+aat_budget,0,256,16128,4.691005111686767,0.28627232142857145,State may cross document boundaries; excludes same initial training-length targets.,327cfa4bf725f9bbf441c64023fb926b5d632e34f5038848eabd8e36ec5e5c9e
+aat_budget,0,continuous,16128,4.66282514163426,0.28757440476190477,State may cross document boundaries; excludes same initial training-length targets.,327cfa4bf725f9bbf441c64023fb926b5d632e34f5038848eabd8e36ec5e5c9e
+direct_dense,0,256,16128,4.786632182106139,0.28000992063492064,State may cross document boundaries; excludes same initial training-length targets.,6addc9f40042921b42453227155b38c46506ccd4a9f1cefe8628ea6d02b91805
+direct_dense,0,continuous,16128,4.763731622506702,0.2814360119047619,State may cross document boundaries; excludes same initial training-length targets.,6addc9f40042921b42453227155b38c46506ccd4a9f1cefe8628ea6d02b91805
+aat_d,0,256,16128,4.757501880327861,0.2810639880952381,State may cross document boundaries; excludes same initial training-length targets.,88304b03e855a12ac74a57f73d0db046098a560bc8e3a8ce92400043e69056b8
+aat_d,0,continuous,16128,4.728448886719961,0.28311011904761907,State may cross document boundaries; excludes same initial training-length targets.,88304b03e855a12ac74a57f73d0db046098a560bc8e3a8ce92400043e69056b8
+gated_delta,0,256,16128,4.751578152179718,0.28311011904761907,State may cross document boundaries; excludes same initial training-length targets.,46b3f6d9eea94524766076ba09e2ef8b5328ca570332ebb9a15602b172f6312f
+gated_delta,0,continuous,16128,4.7268914466812495,0.2855902777777778,State may cross document boundaries; excludes same initial training-length targets.,46b3f6d9eea94524766076ba09e2ef8b5328ca570332ebb9a15602b172f6312f
+transformer,0,256,16128,4.770124320946042,0.275421626984127,State may cross document boundaries; excludes same initial training-length targets.,eb4f9ddb2f844ba25091aec080666184f714702f3d328dbbe990e5b9fff0c120
+transformer,0,continuous,16128,6.424277335878402,0.14992559523809523,State may cross document boundaries; excludes same initial training-length targets.,eb4f9ddb2f844ba25091aec080666184f714702f3d328dbbe990e5b9fff0c120
