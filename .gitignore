@@ -51,6 +51,8 @@ coverage.xml
 .pytest_cache/
 cover/
 
+paper/
+
 # Translations
 *.mo
 *.pot
@@ -229,3 +231,9 @@ cache
 **/.deps/
 **/.build-deps/
 **/.venv/
+
+# Anonymous review supplement
+/TMLR/
+/TMLR-supplement.zip
+/TMLR-weights/
+/TMLR-with-weights.zip
