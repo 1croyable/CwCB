@@ -1,59 +1,55 @@
-# RayBind
+# SphBind
 
 [中文说明](Docs/README-CN.md)
 
-RayBind is a recurrent sequence model for PyTorch. It stores past values in a memory whose size stays fixed as the sequence grows. The model asks whether channels can share an address and still retrieve different information from that memory.
+SphBind is a recurrent sequence model for PyTorch. It stores past values in a memory whose size stays fixed as the sequence grows. The model asks whether channels can share an address and still retrieve different information from that memory.
 
-Within each head, a key or query assigns weights to learned reference directions called rays. All value channels in the head share these weights. Each channel pairs the address with its own unit binding vector, giving it a distinct way to read and write at the same address. Each layer reads the existing memory, uses the readout to update the token through a residual connection, and then updates the memory for the next token.
+Each layer projects the input to queries, keys, and values and applies a causal convolution of width four. A linear map and softmax give each head a shared base address. Each value channel combines that address with its own spherical binding vector. The query reads the old memory, and the key and value update it with a gated delta rule. The memory readout and the SwiGLU feed-forward output each have a residual connection.
 
 ## Install and use
 
-From the repository root, run `pip install .`. For CUDA acceleration, install CUDA-enabled PyTorch first, then run `pip install ".[cuda]"`.
+From the repository root, run `pip install .`. For CUDA acceleration, install a CUDA-enabled build of PyTorch.
 
 ```python
 import torch
-from raybind import RayBind, RayBindConfig
+from sphbind import SphBindModel
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-config = RayBindConfig(d_model=64, heads=4, layers=2, ffn_dim=128)
-model = RayBind(config).to(device)
+model = SphBindModel(64, heads=4, layers=2, ffn_dim=128).to(device)
 features = model(torch.randn(8, 12, 64, device=device))
 ```
 
-The model accepts `[batch, time, width]` sequences and `[batch, width]` single-step inputs. Add a task head to turn the output features into predictions. For streaming, pass the state returned by `model.forward_with_state(segment, state)` into the next segment. On supported GPU configurations, RayBind selects its CUDA kernels automatically. The recurrent memory uses FP32 by default.
+The model accepts `[batch, time, width]` sequences and `[batch, width]` single-step inputs. Add a task head to turn the output features into predictions. For streaming, pass the state returned by `model.forward_with_state(segment, state)` into the next segment. On supported GPU configurations, SphBind selects its CUDA kernels automatically. The recurrent memory uses FP32 by default.
 
-## MNIST example
+The two address dimensions are configurable with `address_dim` and `binding_dim`. Use `SphericalBinding(heads, head_dim, binding_dim)` to generate spherical codes only, or `SphBind(d_model, heads=heads)` to attach the complete stateful layer to your model. Both are available from `sphbind`. On supported GPUs the native CUDA scan specializes to the configured dimensions. Otherwise the scan uses PyTorch on the input device.
 
-Install a `torchvision` build matching your PyTorch installation, then run:
+## Use SphBind as a PyTorch layer
 
-```sh
-python examples/mnist/train.py
+The standalone layer takes dimensions directly and returns a tensor of the same shape. Each ordinary call starts with empty memory.
+
+```python
+import torch
+from torch import nn
+from sphbind import SphBind
+
+model = nn.Sequential(
+    nn.Linear(128, 64),
+    SphBind(64, heads=4, address_dim=8, binding_dim=8),
+    nn.LayerNorm(64),
+    nn.Linear(64, 10),
+)
+outputs = model(torch.randn(8, 12, 128))
 ```
 
-The example feeds each flattened image directly into a four-layer RayBind model and adds a linear classifier. It reached **98.34%** on the full MNIST test set after eight epochs on an RTX 3060. The figure shows one test image per digit, with the input on the top row and the four block outputs below. Each image is one step starting from empty memory, so the visible changes come from the feedforward residual updates. The script saves its figure to `_runs/mnist/layer_outputs.png`.
+For streaming, pass the state explicitly. CUDA dispatch is automatic when the layer and inputs are on a supported CUDA device.
 
-![MNIST inputs and the outputs of four RayBind blocks](Docs/Imgs/mnist_layers.png)
+```python
+import torch
+from sphbind import SphBind
 
-## Reproduce the paper
-
-The full suite targets Linux with a BF16-capable GPU, PyTorch 2.12, and CUDA 13.
-
-```sh
-pip install ".[cuda]" -r examples/paper/requirements.txt
-python examples/paper/reproduce.py
+layer = SphBind(64, heads=4)
+first_segment = torch.randn(8, 6, 64)
+next_segment = torch.randn(8, 6, 64)
+first_output, state = layer.forward_with_state(first_segment)
+next_output, state = layer.forward_with_state(next_segment, state)
 ```
-
-To run one experiment, use `python examples/paper/reproduce.py --experiment pg19`, replacing `pg19` with an entry below.
-
-| Experiment | What it runs |
-| --- | --- |
-| `wikitext` | Main WikiText-103 training, identity comparisons, and streaming evaluations |
-| `context64` | Context-64 WikiText-103 comparisons, including the Gated Delta baseline |
-| `small-generation` | First-token and generation latency for small models |
-| `recall` | Associative recall, capacity, delay, overwrite, and training-shape checks |
-| `binding` | Shared versus channel-specific binding and static versus geometric readout |
-| `injection` | Content-injection rotation ablation |
-| `two-key` | Two-key retrieval and WikiText-103 comparisons |
-| `pg19` | Four 0.3B models, matched-suffix extrapolation, and generation timing |
-
-The runner unpacks the experiment code and writes results to `_runs/`. The [reported results](examples/paper/reported/) are available separately as tables and CSVs.

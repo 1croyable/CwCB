@@ -3,9 +3,9 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "raybind"
+name = "sphbind"
 version = "0.1.0"
-description = "RayBind recurrent layers for PyTorch"
+description = "SphBind recurrent layers for PyTorch"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -15,7 +15,7 @@ dependencies = ["torch>=2.4"]
 cuda = ["triton>=3.2; platform_system == 'Linux'", "triton-windows>=3.2; platform_system == 'Windows'"]
 
 [tool.setuptools.packages.find]
-include = ["raybind", "raybind.*"]
+include = ["sphbind", "sphbind.*"]
 
 [tool.setuptools.package-data]
-"raybind.cuda" = ["*.cu"]
+"sphbind.cuda" = ["*.cu"]
