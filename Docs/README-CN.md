@@ -1,59 +1,55 @@
-# RayBind
+# SphBind
 
 [English](../README.md)
 
-RayBind 是一个 PyTorch 循环序列模型。它把历史值保存在固定大小的记忆中，序列变长时记忆的大小保持不变。我们想解决的问题是，同一个注意力头里的各个值通道能否共用一个地址，同时从记忆中读出不同的信息？
+SphBind 是一个 PyTorch 循环序列模型。它把历史值保存在固定大小的记忆中，序列变长时记忆的大小保持不变。我们想解决的问题是，同一个注意力头里的各个值通道能否共用一个地址，同时从记忆中读出不同的信息？
 
-在每个头中，键和查询都会对一组可学习的参考方向计算权重，这些方向称为射线。头内的通道共享这组权重，但各自把地址和自己的单位绑定向量组合起来，因此可以在同一地址上使用不同的方式读写。每一层先读取旧记忆，将读出结果以残差形式加到当前 token 上，再更新记忆供后续 token 使用。
+每层先对输入做 Q/K/V 线性投影，再接宽度为 4 的因果卷积。线性层和 softmax 生成每个头共享的基础地址，各 value 通道用自己的球面绑定向量细化地址。查询先从旧记忆读出内容，键和值再用门控 Delta 规则更新记忆。记忆读出和 SwiGLU 的输出分别通过残差连接加回当前 token。
 
 ## 安装与使用
 
-在仓库根目录运行 `pip install .`。如需 CUDA 加速，先安装支持 CUDA 的 PyTorch，再运行 `pip install ".[cuda]"`。
+在仓库根目录运行 `pip install .`。如需 CUDA 加速，请安装支持 CUDA 的 PyTorch。
 
 ```python
 import torch
-from raybind import RayBind, RayBindConfig
+from sphbind import SphBindModel
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-config = RayBindConfig(d_model=64, heads=4, layers=2, ffn_dim=128)
-model = RayBind(config).to(device)
+model = SphBindModel(64, heads=4, layers=2, ffn_dim=128).to(device)
 features = model(torch.randn(8, 12, 64, device=device))
 ```
 
 模型接受 `[批量, 时间, 特征]` 的序列，也接受 `[批量, 特征]` 的单步输入。需要预测时可以在输出特征后接任务头。流式运行时，把 `model.forward_with_state(segment, state)` 返回的状态传给下一段。显卡和模型配置满足条件时会自动使用 CUDA 加速，循环记忆默认采用 FP32。
 
-## MNIST 示例
+基础地址和球面码维数分别用 `address_dim` 和 `binding_dim` 配置。只需生成球面码时可用 `SphericalBinding(heads, head_dim, binding_dim)`，需要接入完整记忆层时可用 `SphBind(d_model, heads=heads)`，两者都可从 `sphbind` 导入。在支持的显卡上，原生 CUDA 扫描会按配置维数编译。其他环境在输入所在设备上使用 PyTorch 实现。
 
-安装与 PyTorch 版本匹配的 `torchvision`，然后运行：
+## 在 PyTorch 中独立使用 SphBind
 
-```sh
-python examples/mnist/train.py
+可以直接传入各个维度。该层返回与输入同形状的特征，每次普通调用都从空记忆开始。
+
+```python
+import torch
+from torch import nn
+from sphbind import SphBind
+
+model = nn.Sequential(
+    nn.Linear(128, 64),
+    SphBind(64, heads=4, address_dim=8, binding_dim=8),
+    nn.LayerNorm(64),
+    nn.Linear(64, 10),
+)
+outputs = model(torch.randn(8, 12, 128))
 ```
 
-示例把展平后的整张图直接输入四层 RayBind，再用线性层分类。在 RTX 3060 上训练 8 轮后，完整 MNIST 测试集准确率为 **98.34%**。下图从测试集为 0 到 9 各取一张，首行为原图，下面四行依次为各层的输出。每张图都是从空记忆开始的单步输入，图中的变化来自前馈残差更新。脚本将生成的图片保存到 `_runs/mnist/layer_outputs.png`。
+流式处理时显式传递状态。把模块和输入移到支持的 CUDA 设备后，会自动使用原生 CUDA 实现。
 
-![MNIST 原图与 RayBind 四层的输出](Imgs/mnist_layers.png)
+```python
+import torch
+from sphbind import SphBind
 
-## 复现论文实验
-
-完整复现使用 Linux、支持 BF16 的显卡、PyTorch 2.12 和 CUDA 13。
-
-```sh
-pip install ".[cuda]" -r examples/paper/requirements.txt
-python examples/paper/reproduce.py
+layer = SphBind(64, heads=4)
+first_segment = torch.randn(8, 6, 64)
+next_segment = torch.randn(8, 6, 64)
+first_output, state = layer.forward_with_state(first_segment)
+next_output, state = layer.forward_with_state(next_segment, state)
 ```
-
-单独复现某项实验时，可运行 `python examples/paper/reproduce.py --experiment pg19`，把 `pg19` 换成下表中的实验名。
-
-| 实验名 | 内容 |
-| --- | --- |
-| `wikitext` | WikiText-103 主实验、身份参数化对照与流式评估 |
-| `context64` | 长度为 64 的 WikiText-103 对照实验，包括 Gated Delta 基线 |
-| `small-generation` | 小模型的首 token 延迟和生成延迟 |
-| `recall` | 关联检索、容量、延迟、覆盖及训练设置检查 |
-| `binding` | 共享绑定与通道绑定、静态读取与几何读取的对照 |
-| `injection` | 内容写入旋转消融 |
-| `two-key` | 双键检索与 WikiText-103 对照 |
-| `pg19` | 四个约 3 亿参数模型的对照、匹配后缀长度外推与生成测时 |
-
-脚本会解包实验代码，并将输出保存在 `_runs/`。论文中已报告的数据可直接查看 [结果表和 CSV](../examples/paper/reported/)。

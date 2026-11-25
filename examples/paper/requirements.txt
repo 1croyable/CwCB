@@ -1,6 +1,0 @@
-numpy
-datasets
-transformers==5.14.1
-einops==0.8.2
-flash-linear-attention==0.5.2; platform_system == "Linux"
-fla-core==0.5.2; platform_system == "Linux"

@@ -1,5 +1,0 @@
-"model","suite","seed","updates","condition","accuracy"
-"old_delta",,"0","800","default held-out synthetic condition","0.0625"
-"old_delta",,"0","800","default held-out synthetic condition","0.07421875"
-"fixed",,"0","800","default held-out synthetic condition","0.5"
-"fixed",,"0","800","default held-out synthetic condition","0.05859375"
