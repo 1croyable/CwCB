@@ -4,8 +4,6 @@ from functools import cache
 from pathlib import Path
 import torch
 
-# Two warps per block, with smaller thread groups for individual states.
-THREADS_PER_BLOCK = 64
 
 @cache
 def _compiler():
@@ -104,16 +102,3 @@ def _driver():
         _driver.value = d
     return _driver.value
 
-
-def _launch(kernel, tensors, sizes, states):
-    arguments = [ct.c_void_p(tensor.data_ptr()) for tensor in tensors]
-    arguments.extend(ct.c_int(size) for size in sizes)
-    parameters = (ct.c_void_p * len(arguments))(
-        *(ct.addressof(argument) for argument in arguments)
-    )
-    groups = THREADS_PER_BLOCK // 8
-    blocks = (states + groups - 1) // groups
-    stream = torch.cuda.current_stream().cuda_stream
-    _check(_driver().cuLaunchKernel(
-        kernel, blocks, 1, 1, THREADS_PER_BLOCK, 1, 1, 0, stream, parameters, None
-    ))

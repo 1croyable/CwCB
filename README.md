@@ -1,55 +1,28 @@
-# SphBind
+# CwCB
 
-[中文说明](Docs/README-CN.md)
+Channel-wise circular binding for PyTorch. Maps shared addresses to channel-specific addresses with a learned low-rank code.
 
-SphBind is a recurrent sequence model for PyTorch. It stores past values in a memory whose size stays fixed as the sequence grows. The model asks whether channels can share an address and still retrieve different information from that memory.
-
-Each layer projects the input to queries, keys, and values and applies a causal convolution of width four. A linear map and softmax give each head a shared base address. Each value channel combines that address with its own spherical binding vector. The query reads the old memory, and the key and value update it with a gated delta rule. The memory readout and the SwiGLU feed-forward output each have a residual connection.
-
-## Install and use
-
-From the repository root, run `pip install .`. For CUDA acceleration, install a CUDA-enabled build of PyTorch.
-
-```python
-import torch
-from sphbind import SphBindModel
-
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-model = SphBindModel(64, heads=4, layers=2, ffn_dim=128).to(device)
-features = model(torch.randn(8, 12, 64, device=device))
+```bash
+pip install .
 ```
 
-The model accepts `[batch, time, width]` sequences and `[batch, width]` single-step inputs. Add a task head to turn the output features into predictions. For streaming, pass the state returned by `model.forward_with_state(segment, state)` into the next segment. On supported GPU configurations, SphBind selects its CUDA kernels automatically. The recurrent memory uses FP32 by default.
-
-The two address dimensions are configurable with `address_dim` and `binding_dim`. Use `SphericalBinding(heads, head_dim, binding_dim)` to generate spherical codes only, or `SphBind(d_model, heads=heads)` to attach the complete stateful layer to your model. Both are available from `sphbind`. On supported GPUs the native CUDA scan specializes to the configured dimensions. Otherwise the scan uses PyTorch on the input device.
-
-## Use SphBind as a PyTorch layer
-
-The standalone layer takes dimensions directly and returns a tensor of the same shape. Each ordinary call starts with empty memory.
-
 ```python
-import torch
-from torch import nn
-from sphbind import SphBind
+from cwcb import CircularBinding, circular_bind
 
-model = nn.Sequential(
-    nn.Linear(128, 64),
-    SphBind(64, heads=4, address_dim=8, binding_dim=8),
-    nn.LayerNorm(64),
-    nn.Linear(64, 10),
-)
-outputs = model(torch.randn(8, 12, 128))
+binding = CircularBinding(heads=12, channels=128, key_width=64, rank=8).cuda()
+addresses = binding(keys, coordinates)
 ```
 
-For streaming, pass the state explicitly. CUDA dispatch is automatic when the layer and inputs are on a supported CUDA device.
+Inputs use shapes `keys [B,H,T,K]` and `coordinates [B,H,T,rank]`.
+Output has shape `[B,H,T,C,K]`. The code parameter has shape `[H,C,rank,K]`.
+The functional form is `circular_bind(keys, coordinates, code)`.
 
-```python
-import torch
-from sphbind import SphBind
+Output addresses are normalized by default. Set `normalize=False` to preserve their magnitude.
+Zero-initialized codes reproduce each input address across channels, followed by the chosen normalization.
+The host supplies token coordinates and consumes the addresses in its own update and readout.
 
-layer = SphBind(64, heads=4)
-first_segment = torch.randn(8, 6, 64)
-next_segment = torch.randn(8, 6, 64)
-first_output, state = layer.forward_with_state(first_segment)
-next_output, state = layer.forward_with_state(next_segment, state)
-```
+`backend="auto"` selects CUDA for widths 16, 32, 64 or 128 and ranks 1–32.
+Other shapes use PyTorch. `backend="torch"` selects the reference explicitly.
+CUDA uses FP32 arithmetic and supports first-order gradients. Use the reference for higher-order gradients.
+The kernel compiles for the current GPU using NVRTC bundled with a CUDA-enabled PyTorch installation.
+Returned addresses occupy B × H × T × C × K elements.
