@@ -232,8 +232,4 @@ cache
 **/.build-deps/
 **/.venv/
 
-# Anonymous review supplement
-/TMLR/
-/TMLR-supplement.zip
-/TMLR-weights/
-/TMLR-with-weights.zip
+/paper/
