@@ -3,19 +3,16 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sphbind"
+name = "cwcb"
 version = "0.1.0"
-description = "SphBind recurrent layers for PyTorch"
+description = "Channel-wise Circular Binding (CwCB) for linear-attention memories"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = ["torch>=2.4"]
 
-[project.optional-dependencies]
-cuda = ["triton>=3.2; platform_system == 'Linux'", "triton-windows>=3.2; platform_system == 'Windows'"]
-
 [tool.setuptools.packages.find]
-include = ["sphbind", "sphbind.*"]
+include = ["cwcb", "cwcb.*"]
 
 [tool.setuptools.package-data]
-"sphbind.cuda" = ["*.cu"]
+"cwcb.cuda" = ["*.cu"]
