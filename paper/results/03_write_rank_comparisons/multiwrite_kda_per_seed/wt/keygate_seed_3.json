@@ -1,0 +1,16 @@
+{
+  "model": "keygate",
+  "seed": 3,
+  "update": 4000,
+  "test_nll": 5.111725135068438,
+  "test_ppl": 165.9564052795735,
+  "validation_best_update": 4000,
+  "validation_best_test_nll": 5.111725135068438,
+  "parameters": 3431228,
+  "state_elements": 17472,
+  "training_targets": 16384000,
+  "test_targets": 284416,
+  "training_order_sha256": "86d2104e63242ca6e89ba9b9c750411ddea5bae8173b135cdfaf61bf7ec6eba5",
+  "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+  "train_tok_per_second": 62718.15584508018
+}

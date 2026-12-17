@@ -1,0 +1,35 @@
+{
+  "state": "complete",
+  "signature": "0328d3476de20e904d0c5e030b4218170f307d1d2b14c3f313dfab6bc140de53",
+  "execution_signature": "0328d3476de20e904d0c5e030b4218170f307d1d2b14c3f313dfab6bc140de53",
+  "model": "gated_delta",
+  "seed": 0,
+  "updates": 61035,
+  "training_tokens": 999997440,
+  "training_seconds": 42659.46182013466,
+  "tokens_per_second": 23441.398398702146,
+  "best_update": 61035,
+  "training_order_sha256": "aed9a1a66e9cdd91d0b7f68d1e56da6bae8aa2b96801b81ee6957e09b7e13c27",
+  "validation": {
+    "nll": 2.9688968734494896,
+    "ppl": 19.470429397387935,
+    "token_accuracy": 0.4388219034785122,
+    "tokens": 4640231,
+    "windows": 4555,
+    "window_sha256": "a5efed5f0f5a4964ba35b12e681b115781d3e4faf33694b1cf5c5b387d7ce3bd",
+    "context": 1024,
+    "scope": "Every within-document prediction including tails"
+  },
+  "test": {
+    "nll": 2.9374950627351253,
+    "ppl": 18.868522600141038,
+    "token_accuracy": 0.4404537226379998,
+    "tokens": 10583382,
+    "windows": 10384,
+    "window_sha256": "c89c137381c4019a37f8ce9c127fe554e60b4ec5c2f4e761bfab4754cb26fabf",
+    "context": 1024,
+    "scope": "Every within-document prediction including tails"
+  },
+  "peak_allocated_bytes": 7875794432,
+  "scope": "Full fixed token schedule; training wall time includes input transfer, accumulation, clipping and optimizer; evaluation excluded."
+}

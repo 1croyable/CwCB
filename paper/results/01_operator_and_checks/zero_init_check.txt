@@ -1,0 +1,13 @@
+PASS  chunk == recurrent (per-channel rule)                      max rel err 2.99e-07 (tol 1e-04)
+PASS  zero code == Gated DeltaNet                                max rel err 6.44e-07 (tol 1e-04)
+PASS  CwCB(layer) == layer at insertion                          max rel err 3.80e-07 (tol 1e-04)
+PASS  inject_cwcb(model) == model at insertion                   max rel err 7.40e-07 (tol 1e-04)
+      parameters: base 93,480  added by CwCB 40,960  (43.8%)
+PASS  binding parameters receive gradients from zero codes (output moved 1.37e+00)
+PASS  CUDA kernel == reference, outputs + grads (2, 4, 37, 16)   max rel err 1.02e-06 (tol 1e-04)
+PASS  CUDA kernel == reference, outputs + grads (1, 12, 511, 128) max rel err 2.81e-06 (tol 1e-04)
+PASS  CUDA kernel == reference, outputs + grads (3, 2, 70, 24)   max rel err 1.62e-06 (tol 1e-04)
+PASS  CUDA kernel == reference with C = 12 (padded)              max rel err 7.96e-07 (tol 1e-04)
+PASS  CUDA kernel == reference with C = 20 (padded)              max rel err 1.16e-06 (tol 1e-04)
+      layer d=1024 H=12 K=64 C=128 r=8, B=4 T=1024: 66.2 ms fwd+bwd (NVIDIA GeForce RTX 3060)
+ALL PASS

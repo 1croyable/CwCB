@@ -1,0 +1,28 @@
+{
+  "arm": "circ32",
+  "seed": 69,
+  "accuracy": 0.495640625,
+  "parameters": 782912,
+  "rank": [
+    {
+      "directions": {
+        "entropic_energy_rank": 6.729129167089958,
+        "stable_rank": 1.5960656578765207
+      },
+      "actual_write": {
+        "entropic_energy_rank": 4.7265627071289416,
+        "stable_rank": 1.4703595382031232
+      }
+    },
+    {
+      "directions": {
+        "entropic_energy_rank": 38.269669539498594,
+        "stable_rank": 16.761348090125153
+      },
+      "actual_write": {
+        "entropic_energy_rank": 23.570990583018382,
+        "stable_rank": 7.784646087701828
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "model": "dp2",
+  "seed": 7,
+  "accuracy": 0.107125,
+  "updates": 12512,
+  "parameters": 746352,
+  "training_seconds": 631.7552767000161,
+  "wall_seconds_this_invocation": 635.3467240000027,
+  "packed_positions_per_second": 101305.05016800972,
+  "query_targets_per_second": 81044.04013440778,
+  "training_order_sha256": "f07ea36c25e51b5628648e2b0ccf1770aac9f73598f910098abb86710a1477b7",
+  "evaluation_examples": 2000,
+  "evaluation_queries": 64000,
+  "train_ids_sha256": "a19e1796865f64dc880039275bf5d54530f41a3cddf7a99f34773f585d69e464",
+  "train_labels_sha256": "4f8b412a5b9c7cce95c4f95c1daf876d2c1893d89767f27aed5aa9e888a9c668",
+  "test_ids_sha256": "2a83460ca6cea514b2fa51f1392a4c4a782359bcd1d655932b5c9fd08370f248",
+  "test_labels_sha256": "7dd8e91bd5a720269969f78f0d8d9d93cd326ac192a8b9420a47cadc9271189f",
+  "signature": "0b82ac32e26e29f3bfb31c83e2f912adc961d8042a6da84ed01cfa597a02be73"
+}

@@ -51,8 +51,6 @@ coverage.xml
 .pytest_cache/
 cover/
 
-paper/
-
 # Translations
 *.mo
 *.pot
@@ -232,4 +230,5 @@ cache
 **/.build-deps/
 **/.venv/
 
-/paper/
+/data/
+/outputs/

@@ -1,0 +1,139 @@
+{
+  "analysis": "CPU-only reaggregation of existing cached NLL, no checkpoint loading/model inference/training",
+  "definitions": {
+    "original_gap": "L_CwCB-L_GDN",
+    "intervention_change": "L_edited-L_CwCB",
+    "residual_gap": "L_edited-L_GDN"
+  },
+  "algebra": "residual_gap=original_gap+intervention_change, verified per window and for EVERY paired bootstrap draw",
+  "legacy_primary": {
+    "A": {
+      "weight": "equal_window",
+      "windows": 120,
+      "windows_with_positions": 120,
+      "positions": 1497,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 0,
+      "bootstrap_unit": "paired window",
+      "paired_bootstrap_identity_max_abs": 7.632783294297951e-17,
+      "original_gap": {
+        "mean": 0.04800707660033485,
+        "ci95": [
+          0.011908011192687716,
+          0.08576126358483666
+        ]
+      },
+      "intervention_change": {
+        "mean": -0.049437678232964265,
+        "ci95": [
+          -0.07405635811746993,
+          -0.027643487588547427
+        ]
+      },
+      "residual_gap": {
+        "mean": -0.0014306016326294034,
+        "ci95": [
+          -0.04226950741646656,
+          0.03717181315999692
+        ]
+      }
+    },
+    "B": {
+      "weight": "equal_window",
+      "windows": 120,
+      "windows_with_positions": 120,
+      "positions": 1497,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 0,
+      "bootstrap_unit": "paired window",
+      "paired_bootstrap_identity_max_abs": 9.71445146547012e-17,
+      "original_gap": {
+        "mean": 0.05100353921554503,
+        "ci95": [
+          0.006854055492881965,
+          0.1048100600144013
+        ]
+      },
+      "intervention_change": {
+        "mean": -0.06928793025693433,
+        "ci95": [
+          -0.0951238634766088,
+          -0.048268219404967706
+        ]
+      },
+      "residual_gap": {
+        "mean": -0.0182843910413893,
+        "ci95": [
+          -0.06021099135353829,
+          0.02961766239526397
+        ]
+      }
+    }
+  },
+  "channel_mean_primary": {
+    "A": {
+      "weight": "equal_position",
+      "windows": 300,
+      "windows_with_positions": 292,
+      "positions": 3621,
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 0,
+      "bootstrap_unit": "paired window",
+      "paired_bootstrap_identity_max_abs": 2.7755575615628914e-17,
+      "original_gap": {
+        "mean": 0.08860832062131732,
+        "ci95": [
+          0.050757979621569,
+          0.12818321860714957
+        ]
+      },
+      "intervention_change": {
+        "mean": -0.04412891895051296,
+        "ci95": [
+          -0.07011314773876232,
+          -0.018259676812653065
+        ]
+      },
+      "residual_gap": {
+        "mean": 0.04447940167080435,
+        "ci95": [
+          -0.006696129242840221,
+          0.09818132215109898
+        ]
+      }
+    },
+    "B": {
+      "weight": "equal_position",
+      "windows": 300,
+      "windows_with_positions": 292,
+      "positions": 3621,
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 0,
+      "bootstrap_unit": "paired window",
+      "paired_bootstrap_identity_max_abs": 1.3877787807814457e-17,
+      "original_gap": {
+        "mean": 0.05315559446601386,
+        "ci95": [
+          0.021890787938453806,
+          0.08432668639200833
+        ]
+      },
+      "intervention_change": {
+        "mean": -0.03912736937760837,
+        "ci95": [
+          -0.05327340549840198,
+          -0.02514944936813411
+        ]
+      },
+      "residual_gap": {
+        "mean": 0.014028225088405488,
+        "ci95": [
+          -0.019199289397804204,
+          0.0473604269054981
+        ]
+      }
+    }
+  },
+  "interpretation": "Intervention improvement is evidence of a causal contribution within the edited trained model. A residual CI overlapping zero neither establishes equivalence nor complete causal explanation. Intervention may compensate other deficiencies. No recovered percentages. One training seed per checkpoint, CIs describe window sampling variation.",
+  "source_sha256": "6367e326395e8f0649e3225117dd54aea393484b3ae1a2dc0abd8e1fa65429e0"
+}

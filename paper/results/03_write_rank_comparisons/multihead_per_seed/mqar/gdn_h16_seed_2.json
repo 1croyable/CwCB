@@ -1,0 +1,25 @@
+{
+  "signature": {
+    "variant": "gdn_h16",
+    "packs": 4,
+    "seed": 2,
+    "lr": 0.003,
+    "epochs": 16,
+    "pairs": 32,
+    "values": 4096,
+    "batch": 128,
+    "train": 100000,
+    "width": 64,
+    "heads": 4,
+    "layers": 2
+  },
+  "accuracy": 0.100234375,
+  "seconds": 990.4805546999851,
+  "sources": {
+    "run_patched_mqar.py": "82114c33448d990a76b0b09d73fe5efdc63ecc61d29b4f20fc2da61c00a2e6af",
+    "layers.py": "bb432054ce65e9f431283d10152694c141928065797fdf0aaf3891ab73e3491c",
+    "models.py": "e16877fcc53d3bd54ecb01006c22de9665180d0dd3d5db46cdc57c5b44d87217"
+  },
+  "reused_from": "C:\\Projets\\SphBind\\Experiments\\gdn_binding\\results\\patched_mqar\\pairs32_values4096_train100000\\gdn_h16\\m4_s2\\result.json",
+  "actual_heads": 16
+}

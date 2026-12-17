@@ -1,0 +1,96 @@
+{
+  "dataset": "Salesforce/wikitext",
+  "config": "wikitext-103-raw-v1",
+  "tokenizer": "gpt2",
+  "vocab_size": 50257,
+  "eos_token_id": 50256,
+  "dtype": "uint16",
+  "splits": {
+    "train": {
+      "tokens": 118496253,
+      "head_tail_sha256": "29ae103de867bb7107f8c2e4de1d7b2a25a5b19dd87052b99486651e29443fe7"
+    },
+    "validation": {
+      "tokens": 248461,
+      "head_tail_sha256": "5405584d2e5dde00a4f4d7c6669cc410d7e4fe8251e724bded214f7654db5b8a"
+    },
+    "test": {
+      "tokens": 284615,
+      "head_tail_sha256": "5024260a41489a9f503ac94749e9de2de82301281b312043a6237dd2f4286e13",
+      "windows": 1111,
+      "predicted_tokens": 284416
+    }
+  },
+  "training": {
+    "sequence_length": 256,
+    "updates": 4000,
+    "warmup_updates": 200,
+    "tokens_per_update": 4096,
+    "train_subset_tokens": 10000000,
+    "train_spans": 32,
+    "learning_rate": 0.0009,
+    "weight_decay": 0.1
+  },
+  "seed_schedules": {
+    "0": {
+      "training_order_sha256": "87cc3ee5a0c428992550c39c796354e3f8b95aea4f7814db0454491dd3d48e67",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "1": {
+      "training_order_sha256": "a29ede2c18ec3011746735178ffb549b7bd854b4394331714b367167d7e6bd27",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "2": {
+      "training_order_sha256": "4521f85903552f0f773986cc18f77d4cde3f657a3bb013b4aafe39bf7d9f3e62",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "3": {
+      "training_order_sha256": "86d2104e63242ca6e89ba9b9c750411ddea5bae8173b135cdfaf61bf7ec6eba5",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "4": {
+      "training_order_sha256": "8246c1eb5fc56d5c05e050d143641a9ff9179e0610e96442f3ab88063a1350ac",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "5": {
+      "training_order_sha256": "57bd324d0f17123d1d71b572fb4eb1657e9760d2d0b7b434a0a2cc2debaedffe",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "6": {
+      "training_order_sha256": "365a4d63804586e0fb8d263004877bcd5a082afe04cb139bf963f8f5afb01b45",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "7": {
+      "training_order_sha256": "bc9b06be6815f5a7c4a560eec0112617b5c6cc3719cc78c354ab36886d1df199",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "8": {
+      "training_order_sha256": "394b03d7e3159ddb919c17b0e841d8a8a49fc42edf64c20a8632ccbc9bac736b",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    },
+    "9": {
+      "training_order_sha256": "7ae9b8d2700508db50c6290f0d34d502b9503ed72cee5de1c15fdcf9361b1f9c",
+      "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+      "training_targets": 16384000,
+      "test_targets": 284416
+    }
+  }
+}

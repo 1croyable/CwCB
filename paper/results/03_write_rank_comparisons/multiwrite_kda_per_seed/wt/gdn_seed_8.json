@@ -1,0 +1,16 @@
+{
+  "model": "gdn",
+  "seed": 8,
+  "update": 4000,
+  "test_nll": 5.124276273643295,
+  "test_ppl": 168.05247362550506,
+  "validation_best_update": 4000,
+  "validation_best_test_nll": 5.124276273643295,
+  "parameters": 3415880,
+  "state_elements": 17472,
+  "training_targets": 16384000,
+  "test_targets": 284416,
+  "training_order_sha256": "394b03d7e3159ddb919c17b0e841d8a8a49fc42edf64c20a8632ccbc9bac736b",
+  "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+  "train_tok_per_second": 56199.80840270132
+}

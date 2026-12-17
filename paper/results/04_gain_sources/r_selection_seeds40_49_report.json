@@ -1,0 +1,2336 @@
+{
+  "runs": [
+    {
+      "arm": "circ32",
+      "seed": 40,
+      "accuracy": 0.49903125,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 29.269485963400545,
+            "stable_rank": 10.097474963336456
+          },
+          "actual_write": {
+            "entropic_energy_rank": 14.526389873080054,
+            "stable_rank": 4.619461743129035
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 34.098621753182286,
+            "stable_rank": 11.688837710648613
+          },
+          "actual_write": {
+            "entropic_energy_rank": 2.8217642524166355,
+            "stable_rank": 1.2262053595443851
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 41,
+      "accuracy": 0.25040625,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 31.174252013682615,
+            "stable_rank": 11.801771166290761
+          },
+          "actual_write": {
+            "entropic_energy_rank": 20.195063882131556,
+            "stable_rank": 6.7043433844077445
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 23.138049266374505,
+            "stable_rank": 4.7900201876637585
+          },
+          "actual_write": {
+            "entropic_energy_rank": 15.959594291265294,
+            "stable_rank": 4.430971889624963
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 42,
+      "accuracy": 0.42909375,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 3.481393737100177,
+            "stable_rank": 1.2855624902954517
+          },
+          "actual_write": {
+            "entropic_energy_rank": 2.510604636396655,
+            "stable_rank": 1.2117539799507437
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 36.31126703481165,
+            "stable_rank": 14.86825272222952
+          },
+          "actual_write": {
+            "entropic_energy_rank": 21.802109639929917,
+            "stable_rank": 7.283287011028234
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 43,
+      "accuracy": 0.250421875,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 5.841485392982341,
+            "stable_rank": 1.544436261609968
+          },
+          "actual_write": {
+            "entropic_energy_rank": 3.6451368897334735,
+            "stable_rank": 1.3969567172256667
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 34.64852591216065,
+            "stable_rank": 10.759023596339354
+          },
+          "actual_write": {
+            "entropic_energy_rank": 20.772290561455854,
+            "stable_rank": 6.647769340344803
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 44,
+      "accuracy": 0.577171875,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.4609701815635898,
+            "stable_rank": 1.0578924460799457
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.251563902235346,
+            "stable_rank": 1.033950013850193
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 37.1111119240279,
+            "stable_rank": 15.413775209702917
+          },
+          "actual_write": {
+            "entropic_energy_rank": 17.86546237482179,
+            "stable_rank": 3.9724950160221
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 45,
+      "accuracy": 0.252703125,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 19.374921340275392,
+            "stable_rank": 4.098095031370512
+          },
+          "actual_write": {
+            "entropic_energy_rank": 10.828389944564272,
+            "stable_rank": 3.130230305643515
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 33.97447899046293,
+            "stable_rank": 10.466578758907065
+          },
+          "actual_write": {
+            "entropic_energy_rank": 20.88468013848817,
+            "stable_rank": 6.493867723605511
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 46,
+      "accuracy": 0.49909375,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 34.50775437660719,
+            "stable_rank": 13.695515603575611
+          },
+          "actual_write": {
+            "entropic_energy_rank": 19.839571312449188,
+            "stable_rank": 6.345357442933117
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 33.44151273516159,
+            "stable_rank": 11.930425197133264
+          },
+          "actual_write": {
+            "entropic_energy_rank": 9.895950985207293,
+            "stable_rank": 2.177317391304426
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 47,
+      "accuracy": 0.110671875,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 23.77407911939507,
+            "stable_rank": 7.947006337004935
+          },
+          "actual_write": {
+            "entropic_energy_rank": 15.911581163455116,
+            "stable_rank": 5.112617478619644
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 25.808143605526844,
+            "stable_rank": 7.718919507458326
+          },
+          "actual_write": {
+            "entropic_energy_rank": 13.948021611805817,
+            "stable_rank": 3.8693631870416167
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 48,
+      "accuracy": 0.249953125,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 18.38178404174389,
+            "stable_rank": 3.6135307686838543
+          },
+          "actual_write": {
+            "entropic_energy_rank": 10.757695095924202,
+            "stable_rank": 2.931790401336566
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 33.978748919392864,
+            "stable_rank": 12.070328854192995
+          },
+          "actual_write": {
+            "entropic_energy_rank": 22.264787925706646,
+            "stable_rank": 7.489394791007771
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ32",
+      "seed": 49,
+      "accuracy": 0.502625,
+      "parameters": 782912,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 28.596897065393463,
+            "stable_rank": 9.705739908907299
+          },
+          "actual_write": {
+            "entropic_energy_rank": 17.240395676857528,
+            "stable_rank": 5.734430051285441
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 34.737169564798634,
+            "stable_rank": 13.694431841296458
+          },
+          "actual_write": {
+            "entropic_energy_rank": 17.540206556143737,
+            "stable_rank": 4.366756899317128
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 40,
+      "accuracy": 0.25046875,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 27.757933777456024,
+            "stable_rank": 7.545743240623718
+          },
+          "actual_write": {
+            "entropic_energy_rank": 18.814030115110548,
+            "stable_rank": 5.652900584217399
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 13.943644133821726,
+            "stable_rank": 3.5592608984885645
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.274571361173319,
+            "stable_rank": 2.340206357309947
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 41,
+      "accuracy": 0.42665625,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 5.811825344089403,
+            "stable_rank": 1.492309471233747
+          },
+          "actual_write": {
+            "entropic_energy_rank": 3.080564768743729,
+            "stable_rank": 1.277791763320124
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 33.39662493792412,
+            "stable_rank": 12.238117484405949
+          },
+          "actual_write": {
+            "entropic_energy_rank": 20.836619152627378,
+            "stable_rank": 6.650174604017694
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 42,
+      "accuracy": 0.047953125,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 15.141278213416951,
+            "stable_rank": 2.7420639707419743
+          },
+          "actual_write": {
+            "entropic_energy_rank": 11.306646975563378,
+            "stable_rank": 2.528121697820785
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 31.95406020634956,
+            "stable_rank": 10.189106227974946
+          },
+          "actual_write": {
+            "entropic_energy_rank": 19.023578241969258,
+            "stable_rank": 6.291382335878499
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 43,
+      "accuracy": 0.24009375,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 15.821442092381737,
+            "stable_rank": 3.0084319741324586
+          },
+          "actual_write": {
+            "entropic_energy_rank": 7.431655565975096,
+            "stable_rank": 1.9083048459269731
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 31.0999110458652,
+            "stable_rank": 10.788179268368012
+          },
+          "actual_write": {
+            "entropic_energy_rank": 19.68975918446075,
+            "stable_rank": 6.514328183720001
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 44,
+      "accuracy": 0.50015625,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 27.3313524162732,
+            "stable_rank": 9.029496315158678
+          },
+          "actual_write": {
+            "entropic_energy_rank": 16.376555742491032,
+            "stable_rank": 5.138334740524736
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 34.01601482976801,
+            "stable_rank": 12.880936929903989
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.701770079980179,
+            "stable_rank": 1.9378765899992856
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 45,
+      "accuracy": 0.5099375,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 19.620981106112293,
+            "stable_rank": 3.6012479859858937
+          },
+          "actual_write": {
+            "entropic_energy_rank": 10.331786324859184,
+            "stable_rank": 2.573728111011306
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 35.340058249868854,
+            "stable_rank": 13.375798004254053
+          },
+          "actual_write": {
+            "entropic_energy_rank": 21.11991898817313,
+            "stable_rank": 6.852742968133491
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 46,
+      "accuracy": 0.489515625,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.6596890159853719,
+            "stable_rank": 1.083589755813005
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.4553159291220497,
+            "stable_rank": 1.0626575143070527
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 36.67421881806103,
+            "stable_rank": 14.566073991323531
+          },
+          "actual_write": {
+            "entropic_energy_rank": 22.064976667879463,
+            "stable_rank": 6.632326383875058
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 47,
+      "accuracy": 0.596875,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 28.799971312570953,
+            "stable_rank": 10.970149827466976
+          },
+          "actual_write": {
+            "entropic_energy_rank": 13.22483223966302,
+            "stable_rank": 4.147569097441256
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 32.46095038855479,
+            "stable_rank": 10.586682437283994
+          },
+          "actual_write": {
+            "entropic_energy_rank": 12.926328234770839,
+            "stable_rank": 3.2152797750659694
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 48,
+      "accuracy": 0.496734375,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 14.97645668100772,
+            "stable_rank": 2.8254845929694303
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.768585601021183,
+            "stable_rank": 2.2496713888735362
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 37.34923508703266,
+            "stable_rank": 15.791766662703424
+          },
+          "actual_write": {
+            "entropic_energy_rank": 21.859264807386786,
+            "stable_rank": 6.864107683592108
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ64",
+      "seed": 49,
+      "accuracy": 0.250109375,
+      "parameters": 918080,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 30.645513193020115,
+            "stable_rank": 10.045658622281422
+          },
+          "actual_write": {
+            "entropic_energy_rank": 20.176085210575227,
+            "stable_rank": 6.458532487182341
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 22.896966561860353,
+            "stable_rank": 4.674050124336734
+          },
+          "actual_write": {
+            "entropic_energy_rank": 16.105905543491822,
+            "stable_rank": 3.9608431574976626
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 40,
+      "accuracy": 0.252375,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 14.213410589019842,
+            "stable_rank": 3.43616035665029
+          },
+          "actual_write": {
+            "entropic_energy_rank": 9.367103263891059,
+            "stable_rank": 2.7587469093993153
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 32.60493567331523,
+            "stable_rank": 10.22318441567244
+          },
+          "actual_write": {
+            "entropic_energy_rank": 19.792715978595172,
+            "stable_rank": 6.487277988927854
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 41,
+      "accuracy": 0.02340625,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 15.18546610090247,
+            "stable_rank": 3.4065143098938595
+          },
+          "actual_write": {
+            "entropic_energy_rank": 9.3522146849044,
+            "stable_rank": 2.5128729029189647
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 16.319166036393025,
+            "stable_rank": 3.182550304352987
+          },
+          "actual_write": {
+            "entropic_energy_rank": 11.756589296988217,
+            "stable_rank": 3.108071089742577
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 42,
+      "accuracy": 0.02325,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 13.178214338634637,
+            "stable_rank": 2.829350281153004
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.767282307916245,
+            "stable_rank": 2.2453501026586307
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 18.6198164755793,
+            "stable_rank": 3.598643058472959
+          },
+          "actual_write": {
+            "entropic_energy_rank": 10.233973557632002,
+            "stable_rank": 2.7090480522234883
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 43,
+      "accuracy": 0.004453125,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.3033328855036963,
+            "stable_rank": 1.0391162256574498
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.2044761742483527,
+            "stable_rank": 1.025905747205288
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 24.73307964448366,
+            "stable_rank": 6.974388075374224
+          },
+          "actual_write": {
+            "entropic_energy_rank": 12.136813567584941,
+            "stable_rank": 3.77175117953482
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 44,
+      "accuracy": 0.25984375,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 32.054635877541386,
+            "stable_rank": 12.365844414126824
+          },
+          "actual_write": {
+            "entropic_energy_rank": 20.670508568517832,
+            "stable_rank": 6.811148828697929
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 23.45321472215845,
+            "stable_rank": 5.38565921891491
+          },
+          "actual_write": {
+            "entropic_energy_rank": 5.207911951281492,
+            "stable_rank": 1.5491447210158853
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 45,
+      "accuracy": 0.026953125,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 16.417512664497572,
+            "stable_rank": 3.5993177392253193
+          },
+          "actual_write": {
+            "entropic_energy_rank": 11.138988924146567,
+            "stable_rank": 2.728988180881929
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 22.788613428065215,
+            "stable_rank": 4.874089285258961
+          },
+          "actual_write": {
+            "entropic_energy_rank": 13.108069954412338,
+            "stable_rank": 3.3376273574511837
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 46,
+      "accuracy": 0.01321875,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 12.833761335957623,
+            "stable_rank": 2.613062593398916
+          },
+          "actual_write": {
+            "entropic_energy_rank": 9.414551437711447,
+            "stable_rank": 2.274054558194206
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 23.769716959018886,
+            "stable_rank": 5.571100153527855
+          },
+          "actual_write": {
+            "entropic_energy_rank": 14.989521973501455,
+            "stable_rank": 4.17860107939362
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 47,
+      "accuracy": 0.012265625,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.1739130702843616,
+            "stable_rank": 1.0213263857773167
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.1437086640044267,
+            "stable_rank": 1.0176552266816692
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 20.484501372862656,
+            "stable_rank": 4.189699845971493
+          },
+          "actual_write": {
+            "entropic_energy_rank": 12.19464204714199,
+            "stable_rank": 3.259837740946967
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 48,
+      "accuracy": 0.028390625,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 9.06537075608135,
+            "stable_rank": 1.9900369337381496
+          },
+          "actual_write": {
+            "entropic_energy_rank": 6.380896490678044,
+            "stable_rank": 1.7597059483632682
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 22.169556552158976,
+            "stable_rank": 5.074017353817272
+          },
+          "actual_write": {
+            "entropic_energy_rank": 13.44691764580075,
+            "stable_rank": 4.004476556188131
+          }
+        }
+      ]
+    },
+    {
+      "arm": "circ8",
+      "seed": 49,
+      "accuracy": 0.25140625,
+      "parameters": 681536,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 31.750635687126046,
+            "stable_rank": 8.483561370694428
+          },
+          "actual_write": {
+            "entropic_energy_rank": 19.144692232066966,
+            "stable_rank": 5.867280957183106
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 8.010206075438509,
+            "stable_rank": 1.8447827473498022
+          },
+          "actual_write": {
+            "entropic_energy_rank": 6.673289779722644,
+            "stable_rank": 1.8203637798912253
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 40,
+      "accuracy": 0.02278125,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 29.142637268844208,
+            "stable_rank": 7.4136894920822005
+          },
+          "actual_write": {
+            "entropic_energy_rank": 10.325520953804684,
+            "stable_rank": 2.8030497879472955
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 6.839168220016001,
+            "stable_rank": 1.6250175513050102
+          },
+          "actual_write": {
+            "entropic_energy_rank": 5.093996760302298,
+            "stable_rank": 1.5473915497548412
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 41,
+      "accuracy": 0.027671875,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 24.692448633874378,
+            "stable_rank": 5.721965028849561
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.7637928234496,
+            "stable_rank": 2.5383337027720203
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 8.891108945161564,
+            "stable_rank": 1.7974608507342285
+          },
+          "actual_write": {
+            "entropic_energy_rank": 6.401227071662447,
+            "stable_rank": 1.7063317093937451
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 42,
+      "accuracy": 0.01525,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 24.056594404964617,
+            "stable_rank": 5.454057637713495
+          },
+          "actual_write": {
+            "entropic_energy_rank": 9.879623675236145,
+            "stable_rank": 2.669383606500644
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 7.9152008073097875,
+            "stable_rank": 1.7237821251243335
+          },
+          "actual_write": {
+            "entropic_energy_rank": 5.480532252701317,
+            "stable_rank": 1.5949977561730806
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 43,
+      "accuracy": 0.01059375,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 25.79964026984277,
+            "stable_rank": 5.501670751830575
+          },
+          "actual_write": {
+            "entropic_energy_rank": 12.078404728792332,
+            "stable_rank": 2.9939516876625043
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 20.43309041846858,
+            "stable_rank": 3.980157405447714
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.293524793720412,
+            "stable_rank": 2.366046130237497
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 44,
+      "accuracy": 0.012328125,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 28.676603933221415,
+            "stable_rank": 8.494836368009253
+          },
+          "actual_write": {
+            "entropic_energy_rank": 14.513003962262633,
+            "stable_rank": 3.9768583716326664
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 10.399071258404492,
+            "stable_rank": 1.9677667033961583
+          },
+          "actual_write": {
+            "entropic_energy_rank": 7.484050151632781,
+            "stable_rank": 1.8480685211877819
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 45,
+      "accuracy": 0.015359375,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 26.873402357776083,
+            "stable_rank": 7.499465578340031
+          },
+          "actual_write": {
+            "entropic_energy_rank": 11.51044409346484,
+            "stable_rank": 3.271811184834738
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 10.866192777412103,
+            "stable_rank": 2.374277799656017
+          },
+          "actual_write": {
+            "entropic_energy_rank": 8.211118747361542,
+            "stable_rank": 2.2628645324556595
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 46,
+      "accuracy": 0.024125,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 18.49395354094822,
+            "stable_rank": 4.2355801542732365
+          },
+          "actual_write": {
+            "entropic_energy_rank": 6.170502793277945,
+            "stable_rank": 1.9657293540170668
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 8.002442611204843,
+            "stable_rank": 1.7383146562803167
+          },
+          "actual_write": {
+            "entropic_energy_rank": 6.009613180780269,
+            "stable_rank": 1.6500798457014756
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 47,
+      "accuracy": 0.01746875,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 25.553252332912496,
+            "stable_rank": 6.883305414092888
+          },
+          "actual_write": {
+            "entropic_energy_rank": 10.910074031749263,
+            "stable_rank": 3.0188492319036047
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 7.0842806415297535,
+            "stable_rank": 1.6394227588523904
+          },
+          "actual_write": {
+            "entropic_energy_rank": 5.499879139255867,
+            "stable_rank": 1.5844324352887291
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 48,
+      "accuracy": 0.022953125,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 28.581388784761934,
+            "stable_rank": 7.762131547868023
+          },
+          "actual_write": {
+            "entropic_energy_rank": 12.540793919509706,
+            "stable_rank": 3.324625610361691
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 10.046299048233061,
+            "stable_rank": 1.9691713202429293
+          },
+          "actual_write": {
+            "entropic_energy_rank": 6.900027807059471,
+            "stable_rank": 1.840772476231565
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_channel",
+      "seed": 49,
+      "accuracy": 0.018484375,
+      "parameters": 1196608,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 28.957655206470037,
+            "stable_rank": 8.51109884172105
+          },
+          "actual_write": {
+            "entropic_energy_rank": 13.360229345145953,
+            "stable_rank": 3.5685318651553293
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 10.288090118874885,
+            "stable_rank": 2.0053753792395326
+          },
+          "actual_write": {
+            "entropic_energy_rank": 7.236538978730925,
+            "stable_rank": 1.837069486534323
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 40,
+      "accuracy": 0.017828125,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 41,
+      "accuracy": 0.019796875,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 42,
+      "accuracy": 0.02421875,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 43,
+      "accuracy": 0.016203125,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 44,
+      "accuracy": 0.020703125,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 45,
+      "accuracy": 0.016,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 46,
+      "accuracy": 0.023078125,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 47,
+      "accuracy": 0.008921875,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 48,
+      "accuracy": 0.010015625,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "linear_shared",
+      "seed": 49,
+      "accuracy": 0.020984375,
+      "parameters": 680512,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 40,
+      "accuracy": 0.132109375,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 41,
+      "accuracy": 0.001578125,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 42,
+      "accuracy": 0.24853125,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 43,
+      "accuracy": 0.0199375,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 44,
+      "accuracy": 0.008828125,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 45,
+      "accuracy": 0.24896875,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 46,
+      "accuracy": 0.249375,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 47,
+      "accuracy": 0.249890625,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 48,
+      "accuracy": 0.002625,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared32",
+      "seed": 49,
+      "accuracy": 0.09425,
+      "parameters": 657920,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 40,
+      "accuracy": 0.148671875,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 41,
+      "accuracy": 0.25,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 42,
+      "accuracy": 0.00096875,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 43,
+      "accuracy": 0.002609375,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 44,
+      "accuracy": 0.000359375,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 45,
+      "accuracy": 0.000296875,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 46,
+      "accuracy": 0.245203125,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 47,
+      "accuracy": 0.249421875,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 48,
+      "accuracy": 0.000359375,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared64",
+      "seed": 49,
+      "accuracy": 0.0005625,
+      "parameters": 668096,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 40,
+      "accuracy": 0.247890625,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 41,
+      "accuracy": 0.0073125,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 42,
+      "accuracy": 0.22128125,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 43,
+      "accuracy": 0.00925,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 44,
+      "accuracy": 0.019609375,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 45,
+      "accuracy": 0.02265625,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 46,
+      "accuracy": 0.036953125,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 47,
+      "accuracy": 0.030390625,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 48,
+      "accuracy": 0.2500625,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "arm": "shared8",
+      "seed": 49,
+      "accuracy": 0.16984375,
+      "parameters": 650288,
+      "rank": [
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        },
+        {
+          "directions": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          },
+          "actual_write": {
+            "entropic_energy_rank": 1.0,
+            "stable_rank": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "circ8 minus shared8": {
+      "by_seed": {
+        "40": 0.004484375000000013,
+        "41": 0.01609375,
+        "42": -0.19803125000000002,
+        "43": -0.004796875,
+        "44": 0.240234375,
+        "45": 0.004296875000000002,
+        "46": -0.023734375000000002,
+        "47": -0.018125000000000002,
+        "48": -0.22167187500000002,
+        "49": 0.08156250000000001
+      },
+      "mean": -0.011968750000000002
+    },
+    "circ32 minus shared32": {
+      "by_seed": {
+        "40": 0.36692187499999995,
+        "41": 0.24882812499999998,
+        "42": 0.1805625,
+        "43": 0.23048437500000002,
+        "44": 0.56834375,
+        "45": 0.0037343749999999842,
+        "46": 0.24971875,
+        "47": -0.13921875,
+        "48": 0.247328125,
+        "49": 0.408375
+      },
+      "mean": 0.2365078125
+    },
+    "circ64 minus shared64": {
+      "by_seed": {
+        "40": 0.10179687500000001,
+        "41": 0.17665625000000001,
+        "42": 0.046984375,
+        "43": 0.237484375,
+        "44": 0.499796875,
+        "45": 0.5096406250000001,
+        "46": 0.24431250000000002,
+        "47": 0.34745312500000003,
+        "48": 0.496375,
+        "49": 0.24954687500000003
+      },
+      "mean": 0.2910046875
+    },
+    "circ32 minus circ8": {
+      "by_seed": {
+        "40": 0.24665624999999997,
+        "41": 0.227,
+        "42": 0.40584375,
+        "43": 0.24596875,
+        "44": 0.317328125,
+        "45": 0.22574999999999998,
+        "46": 0.485875,
+        "47": 0.09840625,
+        "48": 0.2215625,
+        "49": 0.25121875
+      },
+      "mean": 0.2725609375
+    },
+    "circ64 minus circ8": {
+      "by_seed": {
+        "40": -0.0019062499999999982,
+        "41": 0.40325,
+        "42": 0.024703125,
+        "43": 0.235640625,
+        "44": 0.24031249999999998,
+        "45": 0.482984375,
+        "46": 0.476296875,
+        "47": 0.5846093750000001,
+        "48": 0.46834375,
+        "49": -0.0012968749999999751
+      },
+      "mean": 0.29129375
+    },
+    "linear_channel minus linear_shared": {
+      "by_seed": {
+        "40": 0.004953124999999999,
+        "41": 0.007875,
+        "42": -0.008968750000000001,
+        "43": -0.005609374999999998,
+        "44": -0.008374999999999999,
+        "45": -0.0006406250000000006,
+        "46": 0.0010468749999999992,
+        "47": 0.008546875000000002,
+        "48": 0.012937500000000001,
+        "49": -0.0024999999999999988
+      },
+      "mean": 0.0009265625000000005
+    }
+  }
+}

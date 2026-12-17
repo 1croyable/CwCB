@@ -1,0 +1,16 @@
+{
+  "arm": "A2",
+  "trainable": 19660800,
+  "updates": 2000,
+  "lr_base": 5e-05,
+  "lr_bind": 0.001,
+  "sampler_seed": 77000,
+  "val128_start": 2.992532679479087,
+  "val128_end": 3.0069376752118746,
+  "test_nll": 2.947869279802014,
+  "train_seconds": 2067.113737813,
+  "eval_seconds": 519.3516288150004,
+  "micro_batch": 8,
+  "torch": "2.12.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5090"
+}

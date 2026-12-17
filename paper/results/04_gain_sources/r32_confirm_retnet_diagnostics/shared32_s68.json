@@ -1,0 +1,28 @@
+{
+  "arm": "shared32",
+  "seed": 68,
+  "accuracy": 0.250140625,
+  "parameters": 657920,
+  "rank": [
+    {
+      "directions": {
+        "entropic_energy_rank": 1.0,
+        "stable_rank": 1.0
+      },
+      "actual_write": {
+        "entropic_energy_rank": 1.0,
+        "stable_rank": 1.0
+      }
+    },
+    {
+      "directions": {
+        "entropic_energy_rank": 1.0,
+        "stable_rank": 1.0
+      },
+      "actual_write": {
+        "entropic_energy_rank": 1.0,
+        "stable_rank": 1.0
+      }
+    }
+  ]
+}

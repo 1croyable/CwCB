@@ -1,0 +1,19 @@
+{
+  "arm": "A0",
+  "protocol": "v3",
+  "updates": 20000,
+  "warmup": 500,
+  "lr_base": 5e-05,
+  "lr_bind": 0.0003,
+  "micro_batch": 8,
+  "sampler_seed": 77000,
+  "model_seed": 77000,
+  "trainable": 294073312,
+  "train_seconds": 10282.219384261,
+  "val128_start": 2.992492630388593,
+  "val128_end": 2.9604807354394276,
+  "test_nll": 2.9015267104971065,
+  "eval_seconds": 559.7469816689991,
+  "torch": "2.12.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5090"
+}

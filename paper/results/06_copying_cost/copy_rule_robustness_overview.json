@@ -1,0 +1,62 @@
+{
+  "WT_0_9": {
+    "positive": 81,
+    "estimable": 81,
+    "pointwise_ci_above_zero": 71,
+    "simultaneous_ci_above_zero": 15,
+    "min": 0.015211886981558589,
+    "max": 0.0649564651765354,
+    "worst_rule": [
+      2,
+      64,
+      100,
+      64
+    ],
+    "nonpositive": []
+  },
+  "WT_10_19": {
+    "positive": 81,
+    "estimable": 81,
+    "pointwise_ci_above_zero": 72,
+    "simultaneous_ci_above_zero": 1,
+    "min": 0.026828414568387814,
+    "max": 0.05808457780447496,
+    "worst_rule": [
+      3,
+      128,
+      100,
+      192
+    ],
+    "nonpositive": []
+  },
+  "PG_A": {
+    "positive": 81,
+    "estimable": 81,
+    "pointwise_ci_above_zero": 81,
+    "simultaneous_ci_above_zero": 69,
+    "min": 0.0334157274999398,
+    "max": 0.07955110260219221,
+    "worst_rule": [
+      2,
+      128,
+      100,
+      64
+    ],
+    "nonpositive": []
+  },
+  "PG_B": {
+    "positive": 81,
+    "estimable": 81,
+    "pointwise_ci_above_zero": 72,
+    "simultaneous_ci_above_zero": 59,
+    "min": 0.022058154844914243,
+    "max": 0.058075560150753436,
+    "worst_rule": [
+      4,
+      32,
+      100,
+      64
+    ],
+    "nonpositive": []
+  }
+}

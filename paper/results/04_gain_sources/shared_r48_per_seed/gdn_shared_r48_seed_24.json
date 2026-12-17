@@ -1,0 +1,16 @@
+{
+  "model": "gdn_shared_r48",
+  "seed": 24,
+  "update": 4000,
+  "test_nll": 5.109873665226782,
+  "test_ppl": 165.64942626905093,
+  "validation_best_update": 4000,
+  "validation_best_test_nll": 5.109873665226782,
+  "parameters": 3526472,
+  "state_elements": 17472,
+  "training_targets": 16384000,
+  "test_targets": 284416,
+  "training_order_sha256": "892c8e5bedc94d8c6c62cad46bc5b2164a9edaace708899d4c478598cf36c1c0",
+  "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+  "train_tok_per_second": 38995.57547280788
+}

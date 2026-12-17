@@ -1,0 +1,19 @@
+{
+  "model": "keygate_cwcb",
+  "seed": 4,
+  "accuracy": 0.714421875,
+  "updates": 12512,
+  "parameters": 786280,
+  "training_seconds": 1121.1514871999098,
+  "wall_seconds_this_invocation": 1124.832080799999,
+  "packed_positions_per_second": 57084.168134888554,
+  "query_targets_per_second": 45667.33450791084,
+  "training_order_sha256": "e153f1e86827224591005e3f446587fae2e11d0b560a59f2afb15a959320bd3f",
+  "evaluation_examples": 2000,
+  "evaluation_queries": 64000,
+  "train_ids_sha256": "a9de9310133505209faf5aac2ead31a9b7f4d0671a20adfc12a7206d9aaa95cc",
+  "train_labels_sha256": "4e8cf89302583bdf15ca0d63a569e8840758c3d98d5fc11d0cdeac4633a9316f",
+  "test_ids_sha256": "2a83460ca6cea514b2fa51f1392a4c4a782359bcd1d655932b5c9fd08370f248",
+  "test_labels_sha256": "7dd8e91bd5a720269969f78f0d8d9d93cd326ac192a8b9420a47cadc9271189f",
+  "signature": "d0aff6550a6257b51303c20f1855aacad6afb3250eb3d30ee7fbcc6a942190e9"
+}

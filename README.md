@@ -41,3 +41,7 @@ For a simple additive memory, use values `v` of shape `[B, 2, T, 8]` and a state
 state = state + v[:, :, t, :, None] * w[:, :, t]
 out = (state * r[:, :, t]).sum(dim=-1)
 ```
+
+## Paper experiments
+
+The scripts and reference results of the paper are in [`paper/`](paper/README.md).

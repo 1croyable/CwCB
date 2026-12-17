@@ -1,0 +1,16 @@
+{
+  "model": "dp2_matched",
+  "seed": 5,
+  "update": 4000,
+  "test_nll": 5.0524891545169535,
+  "test_ppl": 156.41131225894074,
+  "validation_best_update": 4000,
+  "validation_best_test_nll": 5.0524891545169535,
+  "parameters": 3526280,
+  "state_elements": 20352,
+  "training_targets": 16384000,
+  "test_targets": 284416,
+  "training_order_sha256": "57bd324d0f17123d1d71b572fb4eb1657e9760d2d0b7b434a0a2cc2debaedffe",
+  "test_starts_sha256": "cf99202e5a3ee166778d7193ffd90eba8c8c428be3b943148e341d966381c2ee",
+  "train_tok_per_second": 41287.96156064713
+}

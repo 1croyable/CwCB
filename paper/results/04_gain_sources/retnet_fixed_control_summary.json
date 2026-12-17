@@ -1,0 +1,195 @@
+{
+  "gdn": {
+    "test_ppl_mean": null,
+    "seeds": 0
+  },
+  "gdn_channel": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_shared": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_linear": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_rot": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_had": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_circ": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_circ_static": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_csph": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_cshift": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_circ_shared_direct": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_circ_common": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_circ_common_residual": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_wide": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "gdn_circ_wide": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_circ": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_circ_static": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_static": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_shared": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_shared_direct": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_common": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_common_residual": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_g3_dynamic": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_g3_static_direct": {
+    "test_ppl_mean": null,
+    "seeds": 0,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_g3_fixed_common": {
+    "test_ppl_mean": 184.46450442671593,
+    "seeds": 10,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  },
+  "retnet_ucirc_g3_dynamic_residual": {
+    "test_ppl_mean": 182.6620756297719,
+    "seeds": 10,
+    "nll_minus_gdn": [],
+    "mean_nll_minus_gdn": null,
+    "sd_nll_minus_gdn": null
+  }
+}
