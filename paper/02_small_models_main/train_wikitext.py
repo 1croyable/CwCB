@@ -1,6 +1,5 @@
 import argparse
 import csv
-import json
 from pathlib import Path
 import sys
 import torch
@@ -33,61 +32,38 @@ def build_model(name, seed, vocab_size=50257):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-dir", type=Path, required=True)
+    parser.add_argument("--data-dir", type=Path, default=Path("data/wt103"))
     parser.add_argument("--output-dir", type=Path, default=Path("outputs/wt103"))
-    parser.add_argument(
-        "--models",
-        nargs="+",
-        default=["gdn", "gdn_cwcb", "retnet", "retnet_ucwcb"],
-        choices=list(MODEL_SPECS),
-    )
+    parser.add_argument("--models", nargs="+", default=["gdn", "gdn_cwcb", "retnet", "retnet_ucwcb"])
     parser.add_argument("--seeds", type=int, nargs="+", default=list(range(10)))
-    parser.add_argument("--updates", type=int, default=4000)
-    parser.add_argument("--save-checkpoints", action="store_true")
-    parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = parser.parse_args()
 
+    device = "cuda" if torch.cuda.is_available() else "cpu"
     train_split = PackedTokenSplit(args.data_dir / "train.bin")
     test_split = PackedTokenSplit(args.data_dir / "test.bin")
-    args.output_dir.mkdir(parents=True, exist_ok=True)
-
-    summary = {}
     for name in args.models:
+        folder = args.output_dir / "checkpoints" / name
+        folder.mkdir(parents=True, exist_ok=True)
         rows = []
         for seed in args.seeds:
             model = build_model(name, seed)
-            params = sum(p.numel() for p in model.parameters())
-            train_wikitext_lm(model, train_split, seed=seed, updates=args.updates, device=args.device)
-            scores = evaluate_wikitext_lm(model, test_split, device=args.device)
-            row = {
-                "model": name,
-                "seed": seed,
-                "parameters": params,
-                "state_elements": model.state_elements(),
-                "test_nll": scores["nll"],
-                "test_ppl": scores["ppl"],
-            }
-            rows.append(row)
-            print(f"{name} seed={seed} nll={scores['nll']:.4f} ppl={scores['ppl']:.2f}", flush=True)
-
-            if args.save_checkpoints:
-                ckpt_dir = args.output_dir / "checkpoints" / name
-                ckpt_dir.mkdir(parents=True, exist_ok=True)
-                torch.save(model.state_dict(), ckpt_dir / f"seed_{seed}.pt")
-
-        csv_path = args.output_dir / f"{name}.csv"
-        with csv_path.open("w", newline="", encoding="utf-8") as handle:
-            writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
+            train_wikitext_lm(model, train_split, seed=seed, device=device)
+            scores = evaluate_wikitext_lm(model, test_split, device=device)
+            rows.append(
+                {
+                    "model": name,
+                    "seed": seed,
+                    "parameters": sum(p.numel() for p in model.parameters()),
+                    "state_elements": model.state_elements(),
+                    "test_nll": scores["nll"],
+                }
+            )
+            torch.save(model.state_dict(), folder / f"seed_{seed}.pt")
+            print(f"{name} seed={seed} nll={scores['nll']:.4f}", flush=True)
+        with (args.output_dir / f"{name}.csv").open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
             writer.writeheader()
             writer.writerows(rows)
-
-        summary[name] = {
-            "mean_nll": sum(r["test_nll"] for r in rows) / len(rows),
-            "mean_ppl": sum(r["test_ppl"] for r in rows) / len(rows),
-            "parameters": rows[0]["parameters"],
-        }
-
-    (args.output_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

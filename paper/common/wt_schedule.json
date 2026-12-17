@@ -8,17 +8,20 @@
   "splits": {
     "train": {
       "tokens": 118496253,
-      "head_tail_sha256": "29ae103de867bb7107f8c2e4de1d7b2a25a5b19dd87052b99486651e29443fe7"
+      "head_tail_sha256": "29ae103de867bb7107f8c2e4de1d7b2a25a5b19dd87052b99486651e29443fe7",
+      "sha256": "3118a2a53f462ac86f50fd043d251e5349066e214b7ab1128218f0edfbf57c44"
     },
     "validation": {
       "tokens": 248461,
-      "head_tail_sha256": "5405584d2e5dde00a4f4d7c6669cc410d7e4fe8251e724bded214f7654db5b8a"
+      "head_tail_sha256": "5405584d2e5dde00a4f4d7c6669cc410d7e4fe8251e724bded214f7654db5b8a",
+      "sha256": "c11ebc02a482e5af440a2f3edd0d7d95637a42c5271f8338210bc8e50c377af1"
     },
     "test": {
       "tokens": 284615,
       "head_tail_sha256": "5024260a41489a9f503ac94749e9de2de82301281b312043a6237dd2f4286e13",
       "windows": 1111,
-      "predicted_tokens": 284416
+      "predicted_tokens": 284416,
+      "sha256": "b97e6cf311c64b74a0be8ea4c30a3074ebb3cc8100681f2bcde5ce00fccd0afb"
     }
   },
   "training": {

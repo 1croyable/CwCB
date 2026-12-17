@@ -219,12 +219,9 @@ __marimo__/
 
 *.pt
 
-data/
-
 Experiments/
 
 cache
-# Reproduction data and results
 /_runs/
 **/.deps/
 **/.build-deps/
