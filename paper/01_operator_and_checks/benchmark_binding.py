@@ -73,7 +73,7 @@ def benchmark_shape(shape, use_graph, repeats):
                     (out * upstream).sum().backward()
             return out
 
-        calls = {name: (lambda b=name: run_once(b)) for name in ("torch", "cuda")}
+        calls = {"torch": lambda: run_once("torch"), "cuda": lambda: run_once("cuda")}
         for fn in calls.values():
             for _ in range(8):
                 fn()

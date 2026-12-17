@@ -2,6 +2,7 @@ import argparse
 import json
 from pathlib import Path
 import sys
+import numpy as np
 import torch
 
 PAPER_DIR = Path(__file__).resolve().parents[1]
@@ -39,31 +40,26 @@ def main():
             print(f"{arm} seed={seed} nll={val:.4f}", flush=True)
         nlls[arm] = vals
 
-    diff = lambda a, b: [x - y for x, y in zip(nlls[a], nlls[b])]
-    margin = lambda d: [x - 0.005 for x in d]
+    gdn = np.array(nlls["gdn"])
+    both = np.array(nlls["gdn_cwcb"])
+    write = np.array(nlls["gdn_cwcb_write_only"])
+    read = np.array(nlls["gdn_cwcb_read_only"])
     tests = {
-        "H1_read_only_minus_gdn": exact_sign_flip(diff("gdn_cwcb_read_only", "gdn"), alternative="less"),
-        "H2_write_only_minus_gdn": exact_sign_flip(diff("gdn_cwcb_write_only", "gdn"), alternative="less"),
-        "H3_read_only_minus_write_only": exact_sign_flip(
-            diff("gdn_cwcb_read_only", "gdn_cwcb_write_only"), "two-sided"
-        ),
-        "H4_read_only_noninferior": exact_sign_flip(
-            margin(diff("gdn_cwcb_read_only", "gdn_cwcb")), alternative="less"
-        ),
-        "H5_write_only_noninferior": exact_sign_flip(
-            margin(diff("gdn_cwcb_write_only", "gdn_cwcb")), alternative="less"
-        ),
+        "H1_read_only_minus_gdn": exact_sign_flip(read - gdn, alternative="less"),
+        "H2_write_only_minus_gdn": exact_sign_flip(write - gdn, alternative="less"),
+        "H3_read_only_minus_write_only": exact_sign_flip(read - write, alternative="two-sided"),
+        "H4_read_only_noninferior": exact_sign_flip(read - both - 0.005, alternative="less"),
+        "H5_write_only_noninferior": exact_sign_flip(write - both - 0.005, alternative="less"),
     }
     p_holm = holm_correction([t["p_sign_flip"] for t in tests.values()])
     for test, p in zip(tests.values(), p_holm):
         test["p_holm"] = p
 
-    mean = lambda v: sum(v) / len(v)
     report = {
         "parameters": params,
-        "means": {k: mean(v) for k, v in nlls.items()},
+        "means": {k: float(np.mean(v)) for k, v in nlls.items()},
         "tests": tests,
-        "write_only_minus_both_ci95": paired_t_ci95(diff("gdn_cwcb_write_only", "gdn_cwcb")),
+        "write_only_minus_both_ci95": paired_t_ci95(write - both),
         "per_seed": nlls,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)

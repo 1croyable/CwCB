@@ -105,7 +105,10 @@ def main():
         print(f"{args.config} {arm} test_nll={scores['nll']:.6f}", flush=True)
 
     ids = sorted(per_arm["A0"])
-    gap = lambda a, b: np.array([per_arm[a][k]["nll"] - per_arm[b][k]["nll"] for k in ids])
+
+    def gap(a, b):
+        return np.array([per_arm[a][k]["nll"] - per_arm[b][k]["nll"] for k in ids])
+
     tests = {"A1_minus_A0": paired_bootstrap(gap("A1", "A0"), resamples=10000, seed=0, alternative="less")}
     if "A2" in per_arm:
         tests["A2_minus_start"] = paired_bootstrap(

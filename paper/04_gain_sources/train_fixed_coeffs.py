@@ -15,21 +15,18 @@ from common.stats import exact_sign_flip, exact_wilcoxon
 
 
 def run_backbone(backbone, train_split, test_split, seeds, device):
-    if backbone == "gdn":
-        dyn_fn = lambda s: build_gdn_model("gdn_cwcb", seed=s)
-        fix_fn = lambda s: build_gdn_model("gdn_cwcb_fixed", seed=s)
-    else:
-        dyn_fn = lambda s: build_retnet_model("retnet_ucwcb_dynamic_residual", seed=s)
-        fix_fn = lambda s: build_retnet_model("retnet_ucwcb_fixed", seed=s)
-
     dyn_nlls = []
     fix_nlls = []
     for seed in seeds:
-        dyn = dyn_fn(seed)
+        if backbone == "gdn":
+            dyn = build_gdn_model("gdn_cwcb", seed=seed)
+            fix = build_gdn_model("gdn_cwcb_fixed", seed=seed)
+        else:
+            dyn = build_retnet_model("retnet_ucwcb_dynamic_residual", seed=seed)
+            fix = build_retnet_model("retnet_ucwcb_fixed", seed=seed)
         train_wikitext_lm(dyn, train_split, seed=seed, device=device)
         d_nll = evaluate_wikitext_lm(dyn, test_split, device=device)["nll"]
 
-        fix = fix_fn(seed)
         train_wikitext_lm(fix, train_split, seed=seed, device=device)
         f_nll = evaluate_wikitext_lm(fix, test_split, device=device)["nll"]
 

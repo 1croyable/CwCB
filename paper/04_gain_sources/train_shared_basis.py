@@ -18,19 +18,22 @@ from train_patched_mqar import PatchedMQARModel, train_and_eval_patched
 
 def run_wt103(train_split, test_split, seeds, device):
     configs = {
-        "gdn": lambda s: build_gdn_model("gdn", seed=s),
-        "gdn_cwcb": lambda s: build_gdn_model("gdn_cwcb", rank=8, seed=s),
-        "gdn_shared_r8": lambda s: build_gdn_model("gdn_cwcb_shared", rank=8, seed=s),
-        "gdn_shared_r48": lambda s: build_gdn_model("gdn_cwcb_shared", rank=48, seed=s),
-        "retnet_ucwcb": lambda s: build_retnet_model("retnet_ucwcb", rank=8, seed=s),
-        "retnet_shared_r8": lambda s: build_retnet_model("retnet_ucwcb_shared", rank=8, seed=s),
+        "gdn": ("gdn", 8),
+        "gdn_cwcb": ("gdn_cwcb", 8),
+        "gdn_shared_r8": ("gdn_cwcb_shared", 8),
+        "gdn_shared_r48": ("gdn_cwcb_shared", 48),
+        "retnet_ucwcb": ("retnet_ucwcb", 8),
+        "retnet_shared_r8": ("retnet_ucwcb_shared", 8),
     }
 
     scores = {}
-    for name, builder in configs.items():
+    for name, (variant, rank) in configs.items():
         vals = []
         for seed in seeds:
-            model = builder(seed)
+            if variant.startswith("gdn"):
+                model = build_gdn_model(variant, rank=rank, seed=seed)
+            else:
+                model = build_retnet_model(variant, rank=rank, seed=seed)
             train_wikitext_lm(model, train_split, seed=seed, device=device)
             nll = evaluate_wikitext_lm(model, test_split, device=device)["nll"]
             vals.append(nll)
@@ -89,8 +92,11 @@ def run_factorial_mqar(seeds, device):
                 grid[f"H{heads}_m{packs}"] = cell
                 print(f"{backbone} H={heads} m={packs} D={cell['diff_mean']:+.3f}", flush=True)
 
-        d = lambda h, m, i: grid[f"H{h}_m{m}"]["diffs"][i]
-        inter = [(d(1, 4, i) - d(1, 1, i)) - (d(4, 4, i) - d(4, 1, i)) for i in range(len(seeds))]
+        inter = []
+        for i in range(len(seeds)):
+            low = grid["H1_m4"]["diffs"][i] - grid["H1_m1"]["diffs"][i]
+            high = grid["H4_m4"]["diffs"][i] - grid["H4_m1"]["diffs"][i]
+            inter.append(low - high)
         report[backbone] = {"grid": grid, "F3_interaction": exact_sign_flip(inter, alternative="greater")}
 
     p_values = [report[b]["F3_interaction"]["p_sign_flip"] for b in ("gdn", "retnet")]

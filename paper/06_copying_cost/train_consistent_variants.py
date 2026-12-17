@@ -129,9 +129,15 @@ def build_consistent_model(variant, seed, vocab_size=50257):
 def code_mismatch(model, test_split, excluded, device, windows=400):
     captured = {}
     hooks = []
+
+    def capture(idx):
+        def hook(module, inputs):
+            captured[idx] = module.codes(inputs[0])
+
+        return hook
+
     for idx, block in enumerate(model.blocks):
-        hook = lambda m, inputs, idx=idx: captured.__setitem__(idx, m.codes(inputs[0]))
-        hooks.append(block.mixer.register_forward_pre_hook(hook))
+        hooks.append(block.mixer.register_forward_pre_hook(capture(idx)))
     starts = non_overlapping_starts(test_split, 256)[:windows]
     rng = np.random.default_rng(0)
     ratios = {idx: [] for idx in range(len(model.blocks))}
@@ -183,16 +189,15 @@ def main():
     test_split = PackedTokenSplit(args.data_dir / "test.bin")
     excluded = top_frequent_tokens(test_split.tokens, top_k=500)
 
-    builders = {
-        "gdn": lambda s: build_gdn_model("gdn", seed=s),
-        "gdn_cwcb": lambda s: build_gdn_model("gdn_cwcb", seed=s),
-        args.variant: lambda s: build_consistent_model(args.variant, seed=s),
-    }
-    scores = {name: {"copy": [], "other": [], "all": []} for name in builders}
+    names = ["gdn", "gdn_cwcb", args.variant]
+    scores = {name: {"copy": [], "other": [], "all": []} for name in names}
     mismatch = {}
     for seed in seeds:
-        for name, build in builders.items():
-            model = build(seed)
+        for name in names:
+            if name.startswith("gdn"):
+                model = build_gdn_model(name, seed=seed)
+            else:
+                model = build_consistent_model(name, seed=seed)
             train_wikitext_lm(model, train_split, seed=seed, device=args.device)
             for key, value in eval_copy_and_other(model, test_split, excluded, args.device).items():
                 scores[name][key].append(float(value))

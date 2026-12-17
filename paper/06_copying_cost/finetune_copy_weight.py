@@ -114,8 +114,12 @@ def main():
         scores[variant, weight, seed] = eval_copy_and_other(model, test_split, excluded, args.device)
         print(variant, weight, seed, scores[variant, weight, seed], flush=True)
 
-    get = lambda v, w, key: np.array([scores[v, w, s][key] for s in args.seeds])
-    point = lambda v, s, key: [scores[v, w, s][key] for w in WEIGHTS]
+    def get(variant, weight, key):
+        return np.array([scores[variant, weight, s][key] for s in args.seeds])
+
+    def point(variant, seed, key):
+        return [scores[variant, w, seed][key] for w in WEIGHTS]
+
     gaps = []
     for s in args.seeds:
         gdn = point("gdn", s, "copy"), point("gdn", s, "other")

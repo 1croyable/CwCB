@@ -80,9 +80,9 @@ def decompose_layer(weights, values, out, pred_pos, src_pos, rand_pos):
     cos_actual = F.cosine_similarity(rec, vi, dim=-1)
     cos_flat_src = F.cosine_similarity(rec - src_term + a_bar_src[..., None] * vi, vi, dim=-1)
 
-    sq = lambda x: x.square().sum(dim=-1)
-    dev_share = sq(dev_term) / sq(rest_term).clamp_min(1e-30)
-    sir = sq(src_term) / sq(rest_term).clamp_min(1e-30)
+    rest_energy = rest_term.square().sum(dim=-1).clamp_min(1e-30)
+    dev_share = dev_term.square().sum(dim=-1) / rest_energy
+    sir = src_term.square().sum(dim=-1) / rest_energy
 
     return {
         "top1_all": top1_all.cpu().numpy(),

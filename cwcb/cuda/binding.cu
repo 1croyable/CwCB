@@ -35,7 +35,6 @@ __device__ __forceinline__ void bind(
     const float* x = X + (long long)row * K + offset;
     const float* z = Z + (long long)row * R;
 
-    // DC and Nyquist are real. The remaining bins use real/imaginary pairs.
     float gain[FEATURES];
     #pragma unroll
     for (int e = 0; e < FEATURES; ++e) gain[e] = offset + e < 2 || !(e & 1) ? 1.f : 0.f;
@@ -72,7 +71,6 @@ __device__ __forceinline__ void bind(
             #pragma unroll
             for (int e = 0; e < FEATURES; ++e) Out[i * K + offset + e] = y[e] * inv;
 
-            // A negative inverse skips the normalization projection in backward.
             if (OutInv && lane == 0) OutInv[i] = total > EPS * EPS ? inv : -inv;
         }
     } else {
@@ -127,7 +125,9 @@ extern "C" __global__ void cwcb_bind_forward(
     const float* x, const float* z, const float* u, float* y, float* inv,
     int heads, int steps, int channels, int batch, int normalize
 ) {
-    bind<false>(x, z, u, nullptr, nullptr, nullptr, y, inv, nullptr, nullptr, heads, steps, channels, batch, normalize);
+    bind<false>(
+        x, z, u, nullptr, nullptr, nullptr, y, inv, nullptr, nullptr, heads, steps, channels, batch, normalize
+    );
 }
 
 extern "C" __global__ void cwcb_bind_backward(

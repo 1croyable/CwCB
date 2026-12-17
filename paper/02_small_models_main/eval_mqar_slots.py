@@ -53,12 +53,11 @@ def main():
             print(
                 f"{arm} seed={seed} acc={metrics['accuracy']:.3f} Np>=2={metrics['np_ge_2']:.3f}", flush=True
             )
-        mean = lambda key: float(np.mean([r[key] for r in rows]))
         dist = {str(k): float(np.mean([r["np_distribution"][str(k)] for r in rows])) for k in range(5)}
         results[arm] = {
-            "mean_accuracy": mean("accuracy"),
-            "mean_np_ge_2": mean("np_ge_2"),
-            "mean_np_ge_3": mean("np_ge_3"),
+            "mean_accuracy": float(np.mean([r["accuracy"] for r in rows])),
+            "mean_np_ge_2": float(np.mean([r["np_ge_2"] for r in rows])),
+            "mean_np_ge_3": float(np.mean([r["np_ge_3"] for r in rows])),
             "mean_np_distribution": dist,
             "per_seed": rows,
         }
